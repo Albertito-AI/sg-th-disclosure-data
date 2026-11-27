@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite this dataset with the observation ID and the Git revision used. Cite the underlying legal instrument separately."
+title: "Sustainability disclosure in Singapore and Thailand"
+type: dataset
+version: "0.1.0"
+date-released: "2026-11-27"
+url: "https://github.com/Albertito-AI/sg-th-disclosure-data"
+authors:
+  - name: "RegNav project"
+contact:
+  - family-names: "Tan"
+    given-names: "Sin Hon Albert"
+    orcid: "https://orcid.org/0009-0001-8996-7933"
+keywords:
+  - sustainability reporting
+  - comparative law
+  - Singapore
+  - Thailand

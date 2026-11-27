@@ -1,0 +1,22 @@
+observation_id,source_id,role,pinpoint
+sg-targets-2023,sg-rule-2023,instruction,Rule 711B(1)(c)
+sg-targets-2023,sg-rule-2023,qualification,"Rule 711B(2), first sentence; read second sentence for separate climate treatment"
+sg-targets-2023,sg-guide-2023,instruction,"Paragraph 4.1(d), first sentence"
+sg-stakeholders-2023,sg-guide-2023,instruction,"Paragraph 3.6, second paragraph, final sentence"
+th-targets-2023,th-form-2023,instruction,"Part 1, section 3.1, printed p. 11, second paragraph (organisational goals)"
+th-stakeholders-2023,th-form-2023,instruction,"Part 1, section 3.2.2, printed p. 11, instruction on stakeholder groups and expectations"
+th-stakeholders-2023,th-form-2023,qualification,"Part 1, section 3.2.2, printed p. 11, final clause on the company’s response"
+sg-targets-2025,sg-rule-2025,instruction,Rule 711B(1)(c)
+sg-targets-2025,sg-rule-2025,qualification,"Rule 711B(2), first sentence; read second sentence for separate climate treatment"
+sg-targets-2025,sg-guide-2025-jan,instruction,"Paragraph 4.1(d), first sentence"
+sg-targets-2025,sg-guide-2025-aug,instruction,"Paragraph 4.1(d), first sentence"
+sg-targets-2025,sg-transition,applicability,"p. 2, FY2025 and FY2026 rows and footnote 2(c)"
+sg-stakeholders-2025,sg-guide-2025-jan,instruction,"Paragraph 3.5, second paragraph, final sentence"
+sg-stakeholders-2025,sg-guide-2025-aug,instruction,"Paragraph 3.5, second paragraph, final sentence"
+th-targets-2025,th-form-2023,instruction,"Part 1, section 3.1, printed p. 11, second paragraph (organisational goals)"
+th-targets-2025,th-successor,applicability,"Cover, financial year from which the successor form applies"
+th-targets-2025,th-transition,applicability,"Second paragraph and notes (1), effective date of Tor Jor. 48/2568"
+th-stakeholders-2025,th-form-2023,instruction,"Part 1, section 3.2.2, printed p. 11, instruction on stakeholder groups and expectations"
+th-stakeholders-2025,th-form-2023,qualification,"Part 1, section 3.2.2, printed p. 11, final clause on the company’s response"
+th-stakeholders-2025,th-successor,applicability,"Cover, financial year from which the successor form applies"
+th-stakeholders-2025,th-transition,applicability,"Second paragraph and notes (1), effective date of Tor Jor. 48/2568"

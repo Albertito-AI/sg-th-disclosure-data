@@ -1,0 +1,8 @@
+{
+  "project": "sg-th-disclosure-data",
+  "sources": [
+    "README.md",
+    "codebook.md"
+  ],
+  "sample_query": "targets clause"
+}

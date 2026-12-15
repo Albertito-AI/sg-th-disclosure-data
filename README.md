@@ -12,6 +12,18 @@ For general sustainability targets, Singapore retained the route for explaining 
 
 The same ordinary Thai form supplies both observations for each topic. Section 3.1 asks the company to disclose organisational sustainability objectives if it has them. Section 3.2.2 instructs the company to identify key stakeholder groups and summarise their expectations, then recommends explaining its response. A coding scheme that gives every clause the same weight would erase a distinction in the Thai wording. The successor form starts with financial years ending 31 December 2026. [Thai form used here, p. 11](https://publish.sec.or.th/nrs/9731s.pdf#page=11) · [Successor form, cover](https://publish.sec.or.th/nrs/11029s.pdf)
 
+## A comparison to reproduce
+
+Suppose a report names its suppliers and says what they expect. Has the company also told readers what came of the discussion? Look for the evidence before assigning a score.
+
+1. Filter [the observations](data/observations.csv) to `stakeholders` and join them to [the evidence](data/evidence.csv) by `observation_id`.
+2. Compare `sg-stakeholders-2023` with `sg-stakeholders-2025`. Read the last sentence of the second paragraph of the engagement provision in each guide. Did the instruction change when its number changed?
+3. For `th-stakeholders-2025`, separate what section 3.2.2 says about identifying groups and expectations from what it says about the company’s response. Check the Thai verbs and the reporting period before using the English coding.
+
+The comparison turns on three different facts. Knowing what a supplier expected tells us little about how the company responded or what the engagement achieved. A reader who assigns a single mark for mentioning suppliers loses both distinctions. These observations code instruments. They cannot tell us whether a particular company complied.
+
+[Follow the question into the case law and enforcement record](https://alberttansinhon.com/asean-esg-law/) in Albert Tan Sin Hon’s guide to ESG law and governance in ASEAN.
+
 ## Check the work
 
 Download the CSVs to examine them in a spreadsheet, or run the following from this directory with Python 3. The comparison works offline.

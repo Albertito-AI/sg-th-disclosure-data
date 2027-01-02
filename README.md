@@ -6,6 +6,14 @@ Which omission would matter if an issuer published its sustainability policy wit
 
 This is edition **0.1.0**, prepared on 27 November 2026.
 
+## Follow an observation to its clauses
+
+Run `python3 trace_observation.py sg-stakeholders-2025 --compare` to inspect the
+earlier record and both later guide editions with their exact pinpoints.
+The [reading guide](TRACE.md) shows how to make a printable side-by-side
+comparison or a machine-readable file. The reader preserves the differences
+between the instrument, the evidence role and the coded wording.
+
 ## What changed between the two years?
 
 For general sustainability targets, Singapore retained the route for explaining an exclusion in both years. The listing rule and guide serve different purposes: the former identifies a reporting component and the consequence of excluding it, while the latter recommends a coming-year target for each material factor. The guide moved its stakeholder engagement passage from paragraph 3.6 to 3.5. Its call to report material engagement outcomes continued. The distinct climate component has its own rules. [2023 exchange rule](https://rulebook.sgx.com/node/6528/revisions/26623/view) · [2025 exchange rule](https://rulebook.sgx.com/node/6528/revisions/30156/view) · [2023 guide](https://rulebook.sgx.com/node/6532/revisions/26630/view) · [Guide at the end of 2025](https://rulebook.sgx.com/node/6532/revisions/46833/view)
